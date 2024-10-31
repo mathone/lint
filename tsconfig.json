@@ -1,0 +1,71 @@
+{
+  "compilerOptions": {
+    "allowUnreachableCode": false,
+    "allowUnusedLabels": false,
+    "alwaysStrict": true,
+    "exactOptionalPropertyTypes": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitAny": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noImplicitThis": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noUncheckedIndexedAccess": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "strict": true,
+    "strictBindCallApply": true,
+    "strictBuiltinIteratorReturn": true,
+    "strictFunctionTypes": true,
+    "strictNullChecks": true,
+    "strictPropertyInitialization": true,
+    "useUnknownInCatchVariables": true,
+
+    "allowArbitraryExtensions": true,
+    "baseUrl": ".",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "noUncheckedSideEffectImports": false,
+    "paths": {},
+    "resolveJsonModule": true,
+    "rootDirs": ["."],
+    "types": [],
+
+    "declaration": true,
+    "inlineSourceMap": false,
+    "inlineSources": false,
+    "newLine": "lf",
+    "noEmit": false,
+    "outDir": "dist",
+    "removeComments": true,
+    "sourceMap": false,
+
+    "allowJs": true,
+    "checkJs": true,
+
+    "disableSizeLimit": true,
+
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": false,
+    "experimentalDecorators": true,
+    "lib": ["ESNext", "DOM"],
+    "target": "ESNext",
+
+    "diagnostics": false,
+    "explainFiles": false,
+    "extendedDiagnostics": false,
+    "generateCpuProfile": null,
+    "generateTrace": null,
+    "listEmittedFiles": false,
+    "traceResolution": false,
+
+    "noErrorTruncation": true,
+    "preserveWatchOutput": true,
+    "pretty": true,
+
+    "skipLibCheck": true
+  }
+}

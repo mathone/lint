@@ -1,0 +1,12 @@
+.github/
+.typescript/
+src/
+node_modules/
+
+.gitignore
+.npmignore
+.npmrc
+changelog.md
+readme.md
+tsconfig.json
+yarn.lock
