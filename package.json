@@ -1,0 +1,35 @@
+{
+  "name": "@mathone/lint",
+  "version": "0.0.0",
+  "description": "Lint Library",
+  "license": "MIT",
+  "author": {
+    "name": "Lucas Mathioni",
+    "email": "mathioni@me.com",
+    "url": "https://github.com/lucasmathioni"
+  },
+  "files": [
+    "dist/**/*"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mathone/lint.git"
+  },
+  "homepage": "https://github.com/mathone/lint#readme",
+  "bugs": {
+    "url": "https://github.com/mathone/lint/issues"
+  },
+  "scripts": {
+    "build": "tsc -p ./.typescript/tsconfig.build.json",
+    "build:full": "yarn clean && yarn build",
+    "clean": "rimraf dist",
+    "dev": "tsc --watch",
+    "prepublish": "yarn build:full"
+  },
+  "devDependencies": {
+    "rimraf": "6.0.1",
+    "typescript": "5.6.3"
+  }
+}
