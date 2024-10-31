@@ -1,0 +1,14 @@
+import { type TSESLint } from '@typescript-eslint/utils';
+
+export type Options = {
+  paths?: TSConfigPaths;
+  /**
+   * @default './tsconfig.json'
+   */
+  tsconfig?: string;
+  type: 'typescript';
+};
+
+export type Config = TSESLint.FlatConfig.Config;
+
+export type TSConfigPaths = Record<string, string[]>;

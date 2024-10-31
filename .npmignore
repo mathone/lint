@@ -1,5 +1,6 @@
 .github/
 .typescript/
+.vscode/
 src/
 node_modules/
 
@@ -7,6 +8,7 @@ node_modules/
 .npmignore
 .npmrc
 changelog.md
+eslint.config.js
 readme.md
 tsconfig.json
 yarn.lock
