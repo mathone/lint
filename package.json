@@ -23,10 +23,17 @@
   },
   "scripts": {
     "build": "tsc -p ./.typescript/tsconfig.build.json",
-    "build:full": "yarn clean && yarn build",
+    "build:full": "yarn clean && yarn lint && yarn build",
     "clean": "rimraf dist",
     "dev": "tsc --watch",
+    "lint": "yarn build && yarn lint:eslint --fix",
+    "lint:eslint": "eslint .",
     "prepublish": "yarn build:full"
+  },
+  "dependencies": {
+    "eslint": "9.13.0",
+    "globals": "15.11.0",
+    "typescript-eslint": "8.12.2"
   },
   "devDependencies": {
     "rimraf": "6.0.1",
