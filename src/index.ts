@@ -7,6 +7,7 @@ import type { Config, Options } from './@types';
 import Base from './base';
 import Eslint from './eslint';
 import Import from './import';
+import { getImportSort } from './import-sort';
 import ImportTypescript from './import-typescript';
 import Javascript from './javascript';
 import Prettier from './prettier';
@@ -30,6 +31,7 @@ export function getEslintConfig(
     Javascript,
     Import,
     ImportTypescript,
+    getImportSort(options?.paths),
   ];
   return configBase(...configs, Prettier, ignore);
 }
