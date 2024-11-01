@@ -1,3 +1,15 @@
+## 🔖 0.0.2 (2024-11-10)
+
+### 💡 Features
+
+#### 🧩 Eslint Plugins
+
+- [React](https://github.com/jsx-eslint/eslint-plugin-react);
+- [React Hooks](https://github.com/facebook/react/tree/main/packages/eslint-plugin-react-hooks);
+- [React Redux](https://github.com/DianaSuvorova/eslint-plugin-react-redux);
+- [React Refresh](https://github.com/ArnaudBarre/eslint-plugin-react-refresh);
+- [React A11y](https://github.com/jsx-eslint/eslint-plugin-jsx-a11y);
+
 ## 🔖 0.0.1 (2024-11-10)
 
 ### 💡 Features
