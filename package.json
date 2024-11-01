@@ -29,6 +29,7 @@
     "lint": "yarn build && yarn lint:prettier --write && yarn lint:eslint --fix",
     "lint:eslint": "eslint .",
     "lint:prettier": "prettier .",
+    "prepare": "husky",
     "prepublish": "yarn build:full"
   },
   "dependencies": {
@@ -55,6 +56,8 @@
     "eslint-plugin-simple-import-sort": "12.1.1",
     "eslint-plugin-sonarjs": "2.0.4",
     "globals": "15.11.0",
+    "husky": "9.1.6",
+    "lint-staged": "15.2.10",
     "prettier": "3.3.3",
     "typescript-eslint": "8.12.2"
   },
