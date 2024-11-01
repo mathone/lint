@@ -6,6 +6,7 @@ import {
 import type { Config, Options } from './@types';
 import Base from './base';
 import Eslint from './eslint';
+import EslintComments from './eslint-comments';
 import Import from './import';
 import { getImportSort } from './import-sort';
 import ImportTypescript from './import-typescript';
@@ -30,6 +31,7 @@ export function getEslintConfig(
   const configs = [
     Base,
     Eslint,
+    EslintComments,
     Typescript,
     TypescriptDeclaration,
     Javascript,
