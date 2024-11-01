@@ -33,7 +33,86 @@
   A comprehensive and customizable lint configuration library for maintaining consistent code quality and style in Typescript projects.
 </p>
 
-# Author
+## 🗂️ Summary
+
+- [🗂️ Summary](#️-summary)
+- [📥 Installation](#-installation)
+- [🛠️ Configuration](#️-configuration)
+  - [ESLint](#eslint)
+  - [Prettier](#prettier)
+- [📖 Usage](#-usage)
+  - [Running ESLint](#running-eslint)
+  - [Running Prettier](#running-prettier)
+- [📝 Changelog](#-changelog)
+- [👨🏻‍💻 Author](#-author)
+
+---
+
+## 📥 Installation
+
+To install the library, run the following command in the terminal:
+
+```bash
+yarn add --dev @mathone/lint
+```
+
+## 🛠️ Configuration
+
+After the installation, follow the instructions below to configure ESLint and Prettier in your project.
+
+### ESLint
+
+1. In the root of your project, create a file called `eslint.config.js` with the following content:
+
+```javascript
+const { getEslintConfig } = require('@mathone/lint');
+const tsConfig = require('./tsconfig.json');
+
+module.exports = getEslintConfig(
+  {
+    ignores: ['dist'],
+  },
+  {
+    paths: tsConfig.compilerOptions.paths,
+    tsconfig: './tsconfig.json',
+    type: 'typescript',
+  },
+);
+```
+
+2. This file configures ESLint to ignore the dist folder and use the path options defined in your tsconfig.json.
+
+### Prettier
+
+1. In the root of your project, create a file called prettier.config.js with the following content:
+
+```javascript
+module.exports = require('@mathone/lint').prettierConfig;
+```
+
+2. This ensures that Prettier uses the default settings defined in the @mathone/lint library.
+
+## 📖 Usage
+
+After you have configured the eslint.config.js and prettier.config.js files, you can run ESLint and Prettier on your code to check for compliance and automatically format your code:
+
+### Running ESLint
+
+```bash
+yarn eslint .
+```
+
+### Running Prettier
+
+```bash
+yarn prettier .
+```
+
+## 📝 Changelog
+
+For details about changes in each version, please refer to the [changelog.md](./changelog.md).
+
+## 👨🏻‍💻 Author
 
 <a href="https://www.github.com/lucasmathioni">
   <img alt="avatar" width="100px" src="https://avatars.githubusercontent.com/u/25616687?v=4" />
