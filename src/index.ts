@@ -18,6 +18,7 @@ import Perfectionist from './perfectionist';
 import Prettier from './prettier';
 import Regex from './regex';
 import RequireSort from './require-sort';
+import Sonar from './sonar';
 import { getTypescript } from './typescript';
 import { getTypescriptDeclaration } from './typescript-declaration';
 
@@ -46,6 +47,7 @@ export function getEslintConfig(
     MarkdownTypescript,
     Regex,
     Perfectionist,
+    Sonar,
   ];
   return configBase(...configs, Prettier, ignore);
 }
