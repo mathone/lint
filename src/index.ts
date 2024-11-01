@@ -11,6 +11,7 @@ import Import from './import';
 import { getImportSort } from './import-sort';
 import ImportTypescript from './import-typescript';
 import Javascript from './javascript';
+import Jest from './jest';
 import Markdown from './markdown';
 import MarkdownJavascript from './markdown-javascript';
 import MarkdownTypescript from './markdown-typescript';
@@ -54,6 +55,7 @@ export function getEslintConfig(
     Regex,
     Perfectionist,
     Sonar,
+    Jest,
   ];
   if (options?.type === 'react') {
     configs.push(React);
