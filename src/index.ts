@@ -17,6 +17,7 @@ import MarkdownTypescript from './markdown-typescript';
 import Perfectionist from './perfectionist';
 import Prettier from './prettier';
 import React from './react';
+import ReactHooks from './react-hooks';
 import Regex from './regex';
 import RequireSort from './require-sort';
 import Sonar from './sonar';
@@ -52,6 +53,7 @@ export function getEslintConfig(
   ];
   if (options?.type === 'react') {
     configs.push(React);
+    configs.push(ReactHooks);
   }
   return configBase(...configs, Prettier, ignore);
 }
