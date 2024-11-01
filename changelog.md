@@ -1,3 +1,12 @@
+## 🔖 0.3.0 (2024-11-10)
+
+### 💡 Features
+
+#### 🧩 Eslint Plugins
+
+- [React Native](https://github.com/intellicode/eslint-plugin-react-native);
+- [Jest](https://github.com/jest-community/eslint-plugin-jest);
+
 ## 🔖 0.2.0 (2024-11-10)
 
 ### 💡 Features
