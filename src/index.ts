@@ -11,6 +11,7 @@ import { getImportSort } from './import-sort';
 import ImportTypescript from './import-typescript';
 import Javascript from './javascript';
 import Prettier from './prettier';
+import RequireSort from './require-sort';
 import { getTypescript } from './typescript';
 import { getTypescriptDeclaration } from './typescript-declaration';
 
@@ -32,6 +33,7 @@ export function getEslintConfig(
     Import,
     ImportTypescript,
     getImportSort(options?.paths),
+    RequireSort,
   ];
   return configBase(...configs, Prettier, ignore);
 }
