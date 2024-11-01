@@ -7,7 +7,7 @@ export type Options = {
    * @default './tsconfig.json'
    */
   tsconfig?: string;
-  type: 'typescript';
+  type: 'react' | 'typescript';
 };
 
 export type Config = TSESLint.FlatConfig.Config;
