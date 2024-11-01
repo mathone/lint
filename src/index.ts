@@ -18,6 +18,7 @@ import Prettier from './prettier';
 import React from './react';
 import ReactHooks from './react-hooks';
 import ReactRedux from './react-redux';
+import ReactRefresh from './react-refresh';
 import Regex from './regex';
 import RequireSort from './require-sort';
 import Sonar from './sonar';
@@ -54,6 +55,7 @@ export function getEslintConfig(
     configs.push(React);
     configs.push(ReactHooks);
     configs.push(ReactRedux);
+    configs.push(ReactRefresh);
   }
   return configBase(...configs, Prettier, ignore);
 }
