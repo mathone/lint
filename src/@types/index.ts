@@ -15,3 +15,5 @@ export type Config = TSESLint.FlatConfig.Config;
 export type TSConfigPaths = Record<string, string[]>;
 
 export type PrettierConfig = PrettierConfigBase;
+
+export type LintStagedConfig = Record<string, string | string[]>;
