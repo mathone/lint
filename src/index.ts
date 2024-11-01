@@ -10,6 +10,9 @@ import Import from './import';
 import { getImportSort } from './import-sort';
 import ImportTypescript from './import-typescript';
 import Javascript from './javascript';
+import Markdown from './markdown';
+import MarkdownJavascript from './markdown-javascript';
+import MarkdownTypescript from './markdown-typescript';
 import Prettier from './prettier';
 import RequireSort from './require-sort';
 import { getTypescript } from './typescript';
@@ -34,6 +37,9 @@ export function getEslintConfig(
     ImportTypescript,
     getImportSort(options?.paths),
     RequireSort,
+    Markdown,
+    MarkdownJavascript,
+    MarkdownTypescript,
   ];
   return configBase(...configs, Prettier, ignore);
 }
