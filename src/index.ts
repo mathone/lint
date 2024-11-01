@@ -19,6 +19,7 @@ import Prettier from './prettier';
 import React from './react';
 import ReactA11y from './react-a11y';
 import ReactHooks from './react-hooks';
+import ReactNative from './react-native';
 import ReactRedux from './react-redux';
 import ReactRefresh from './react-refresh';
 import Regex from './regex';
@@ -60,6 +61,12 @@ export function getEslintConfig(
     configs.push(ReactRedux);
     configs.push(ReactRefresh);
     configs.push(ReactA11y);
+  } else if (options?.type === 'react-native') {
+    configs.push(React);
+    configs.push(ReactHooks);
+    configs.push(ReactRedux);
+    configs.push(ReactRefresh);
+    configs.push(ReactNative);
   }
   return configBase(...configs, Prettier, ignore);
 }
