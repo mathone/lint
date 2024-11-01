@@ -14,6 +14,7 @@ import Markdown from './markdown';
 import MarkdownJavascript from './markdown-javascript';
 import MarkdownTypescript from './markdown-typescript';
 import Prettier from './prettier';
+import Regex from './regex';
 import RequireSort from './require-sort';
 import { getTypescript } from './typescript';
 import { getTypescriptDeclaration } from './typescript-declaration';
@@ -40,6 +41,7 @@ export function getEslintConfig(
     Markdown,
     MarkdownJavascript,
     MarkdownTypescript,
+    Regex,
   ];
   return configBase(...configs, Prettier, ignore);
 }
