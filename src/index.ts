@@ -7,10 +7,12 @@ import type { Config, Options } from './@types';
 import Base from './base';
 import Eslint from './eslint';
 import Javascript from './javascript';
+import Prettier from './prettier';
 import { getTypescript } from './typescript';
 import { getTypescriptDeclaration } from './typescript-declaration';
 
 export type * from './@types';
+export * from './configs';
 
 export function getEslintConfig(
   ignore: Config,
@@ -25,5 +27,5 @@ export function getEslintConfig(
     TypescriptDeclaration,
     Javascript,
   ];
-  return configBase(...configs, ignore);
+  return configBase(...configs, Prettier, ignore);
 }

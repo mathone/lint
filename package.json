@@ -26,13 +26,16 @@
     "build:full": "yarn clean && yarn lint && yarn build",
     "clean": "rimraf dist",
     "dev": "tsc --watch",
-    "lint": "yarn build && yarn lint:eslint --fix",
+    "lint": "yarn build && yarn lint:prettier --write && yarn lint:eslint --fix",
     "lint:eslint": "eslint .",
+    "lint:prettier": "prettier .",
     "prepublish": "yarn build:full"
   },
   "dependencies": {
     "eslint": "9.13.0",
+    "eslint-plugin-prettier": "5.2.1",
     "globals": "15.11.0",
+    "prettier": "3.3.3",
     "typescript-eslint": "8.12.2"
   },
   "devDependencies": {

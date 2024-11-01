@@ -9,6 +9,7 @@ node_modules/
 .npmrc
 changelog.md
 eslint.config.js
+prettier.config.js
 readme.md
 tsconfig.json
 yarn.lock
