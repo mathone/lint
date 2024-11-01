@@ -17,6 +17,7 @@ import MarkdownTypescript from './markdown-typescript';
 import Perfectionist from './perfectionist';
 import Prettier from './prettier';
 import React from './react';
+import ReactA11y from './react-a11y';
 import ReactHooks from './react-hooks';
 import ReactRedux from './react-redux';
 import ReactRefresh from './react-refresh';
@@ -58,6 +59,7 @@ export function getEslintConfig(
     configs.push(ReactHooks);
     configs.push(ReactRedux);
     configs.push(ReactRefresh);
+    configs.push(ReactA11y);
   }
   return configBase(...configs, Prettier, ignore);
 }
