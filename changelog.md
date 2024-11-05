@@ -1,3 +1,10 @@
+## 🔖 0.4.0 (2024-11-10)
+
+### 💡 Features
+
+- [Husky](https://typicode.github.io/husky/);
+- [Lint Staged](https://github.com/lint-staged/lint-staged);
+
 ## 🔖 0.3.0 (2024-11-10)
 
 ### 💡 Features

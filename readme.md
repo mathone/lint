@@ -40,6 +40,8 @@
 - [🛠️ Configuration](#️-configuration)
   - [ESLint](#eslint)
   - [Prettier](#prettier)
+  - [Husky](#husky)
+  - [Lint-Staged](#lint-staged)
 - [📖 Usage](#-usage)
   - [Running ESLint](#running-eslint)
   - [Running Prettier](#running-prettier)
@@ -58,7 +60,7 @@ yarn add --dev @mathone/lint
 
 ## 🛠️ Configuration
 
-After the installation, follow the instructions below to configure ESLint and Prettier in your project.
+After the installation, follow the instructions below to configure `eslint`, `prettier`, `husky` and `lint-staged` in your project.
 
 ### ESLint
 
@@ -80,21 +82,49 @@ module.exports = getEslintConfig(
 );
 ```
 
-2. This file configures ESLint to ignore the dist folder and use the path options defined in your tsconfig.json.
+2. This file configures `eslint` to ignore the dist folder and use the path options defined in your `tsconfig.json`.
 
 ### Prettier
 
-1. In the root of your project, create a file called prettier.config.js with the following content:
+1. In the root of your project, create a file called `prettier.config.js` with the following content:
 
 ```javascript
 module.exports = require('@mathone/lint').prettierConfig;
 ```
 
-2. This ensures that Prettier uses the default settings defined in the @mathone/lint library.
+2. This ensures that `prettier` uses the default settings defined in the `@mathone/lint` library.
+
+### Husky
+
+To configure Husky with a `pre-commit` hook to run `lint-staged`:
+
+1. In the terminal, run:
+
+```bash
+yarn husky init
+```
+
+2. In the `.husky/pre-commit` file, add:
+
+```bash
+yarn lint-staged
+```
+
+This will ensure `lint-staged` runs automatically before each commit, applying lint only to modified files.
+
+### Lint-Staged
+
+To configure `lint-staged`, create a `.lintstagedrc.js` file with the following content:
+
+```javascript
+module.exports = require('@mathone/lint').lintStagedConfig;
+```
+
+This setup ensures that `lint-staged` uses the configuration defined in `configs/lint-staged.js` to apply linting only to staged files.
 
 ## 📖 Usage
 
-After you have configured the eslint.config.js and prettier.config.js files, you can run ESLint and Prettier on your code to check for compliance and automatically format your code:
+After you have configured the `eslint.config.js` and `prettier.config.js` files, you can run ESLint and Prettier on your code to check for compliance and automatically format your code:
 
 ### Running ESLint
 
