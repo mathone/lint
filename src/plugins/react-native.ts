@@ -5,7 +5,7 @@ import PluginReactNativeGlobals from 'eslint-plugin-react-native-globals';
 import ParserBabel from '@babel/eslint-parser';
 import { fixupPluginRules } from '@eslint/compat';
 
-import type { Config } from './@types';
+import type { Config } from '../@types';
 
 const config: Config = {
   files: ['**/*.{js,mjs,cjs,jsx,ts,tsx}'],

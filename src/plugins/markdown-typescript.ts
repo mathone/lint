@@ -1,6 +1,6 @@
 import PluginMarkdown from 'eslint-plugin-markdown';
 
-import type { Config } from './@types';
+import type { Config } from '../@types';
 
 const config: Config = {
   files: ['**/*.md/*.{ts,tsx}'],

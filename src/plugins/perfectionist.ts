@@ -1,6 +1,6 @@
 import PluginPerfectionist from 'eslint-plugin-perfectionist';
 
-import type { Config } from './@types';
+import type { Config } from '../@types';
 
 const configAlphabetical = { type: 'alphabetical' };
 

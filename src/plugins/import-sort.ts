@@ -1,6 +1,6 @@
 import SimpleImportSort from 'eslint-plugin-simple-import-sort';
 
-import type { Config, TSConfigPaths } from './@types';
+import type { Config, TSConfigPaths } from '../@types';
 
 const IMPORT_ONLY = ['^\\u0000'];
 const IMPORT_NODE = ['^node:'];

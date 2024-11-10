@@ -1,6 +1,6 @@
 import TypescriptEslint from 'typescript-eslint';
 
-import type { Config } from './@types';
+import type { Config } from '../@types';
 
 /**
  * @see https://typescript-eslint.io/rules

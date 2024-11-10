@@ -1,7 +1,7 @@
 // @ts-expect-error dont exist types
 import PluginJest from 'eslint-plugin-jest';
 
-import type { Config } from './@types';
+import type { Config } from '../@types';
 
 const config: Config = {
   files: ['**/*.{spec,test}.{js,jsx,mjs,cjs,ts,tsx}'],

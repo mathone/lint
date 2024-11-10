@@ -1,4 +1,5 @@
 import { type Config as PrettierConfigBase } from 'prettier';
+import { type ConfigWithExtends as ConfigWithExtendsBase } from 'typescript-eslint';
 import { type TSESLint } from '@typescript-eslint/utils';
 
 export type Options = {
@@ -11,6 +12,8 @@ export type Options = {
 };
 
 export type Config = TSESLint.FlatConfig.Config;
+
+export type ConfigWithExtends = ConfigWithExtendsBase;
 
 export type TSConfigPaths = Record<string, string[]>;
 

@@ -1,6 +1,6 @@
 import PluginPrettier from 'eslint-plugin-prettier';
 
-import type { Config } from './@types';
+import type { Config } from '../@types';
 
 /**
  * ! Need stay right before ignore on config file

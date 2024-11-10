@@ -1,7 +1,7 @@
 // @ts-expect-error dont exist types
 import PluginESlintComments from 'eslint-plugin-eslint-comments';
 
-import type { Config } from './@types';
+import type { Config } from '../@types';
 
 const config: Config = {
   files: ['**/*.{js,mjs,cjs,jsx,ts,tsx}'],

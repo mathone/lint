@@ -1,7 +1,7 @@
 import PluginReact from 'eslint-plugin-react';
 import Globals from 'globals';
 
-import type { Config } from './@types';
+import type { Config } from '../@types';
 
 const config: Config = {
   files: ['**/*.{js,jsx,mjs,cjs,ts,tsx}'],

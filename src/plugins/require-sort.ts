@@ -2,7 +2,7 @@
 import PluginRequireSort from 'eslint-plugin-require-sort';
 import { fixupPluginRules } from '@eslint/compat';
 
-import type { Config } from './@types';
+import type { Config } from '../@types';
 
 const config: Config = {
   files: ['**/*.{js,jsx,mjs,cjs,ts,tsx}'],

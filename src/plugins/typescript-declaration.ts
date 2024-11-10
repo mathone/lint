@@ -1,6 +1,6 @@
 import TypescriptEslint from 'typescript-eslint';
 
-import type { Config } from './@types';
+import type { Config } from '../@types';
 
 export function getTypescriptDeclaration(
   tsConfigPath: string = './tsconfig.json',

@@ -1,6 +1,6 @@
 import Globals from 'globals';
 
-import type { Config } from './@types';
+import type { Config } from '../@types';
 
 /**
  * ! Need stay right after Typescript

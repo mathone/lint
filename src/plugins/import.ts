@@ -1,6 +1,6 @@
 import PluginImportX from 'eslint-plugin-import-x';
 
-import type { Config } from './@types';
+import type { Config } from '../@types';
 
 const config: Config = {
   files: ['**/*.{js,mjs,cjs,jsx}'],
