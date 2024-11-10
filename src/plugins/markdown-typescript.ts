@@ -9,6 +9,7 @@ const config: Config = {
       ecmaFeatures: {
         impliedStrict: true,
       },
+      project: null,
     },
   },
   name: 'markdown (typescript)',
