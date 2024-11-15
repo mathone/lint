@@ -6,6 +6,7 @@ export * from './import-sort';
 export { default as ImportTypescript } from './import-typescript';
 export { default as Javascript } from './javascript';
 export { default as Jest } from './jest';
+export { default as Json } from './json';
 export { default as Markdown } from './markdown';
 export { default as MarkdownJavascript } from './markdown-javascript';
 export { default as MarkdownTypescript } from './markdown-typescript';

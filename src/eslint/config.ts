@@ -11,6 +11,7 @@ import {
   ImportTypescript,
   Javascript,
   Jest,
+  Json,
   Markdown,
   MarkdownJavascript,
   MarkdownTypescript,
@@ -53,6 +54,7 @@ export function getEslintConfig(
     Perfectionist,
     Sonar,
     Jest,
+    Json,
   ];
   if (options?.type === 'react') {
     _configs.push(React);
