@@ -17,6 +17,7 @@ import {
   MarkdownTypescript,
   Perfectionist,
   Prettier,
+  Promise,
   React,
   ReactA11y,
   ReactHooks,
@@ -55,6 +56,7 @@ export function getEslintConfig(
     Sonar,
     Jest,
     Json,
+    Promise,
   ];
   if (options?.type === 'react') {
     _configs.push(React);

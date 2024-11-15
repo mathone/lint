@@ -12,6 +12,7 @@ export { default as MarkdownJavascript } from './markdown-javascript';
 export { default as MarkdownTypescript } from './markdown-typescript';
 export { default as Perfectionist } from './perfectionist';
 export { default as Prettier } from './prettier';
+export { default as Promise } from './promise';
 export { default as React } from './react';
 export { default as ReactA11y } from './react-a11y';
 export { default as ReactHooks } from './react-hooks';
