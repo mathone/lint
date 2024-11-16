@@ -7,6 +7,7 @@ import {
   getImportSort,
   getTypescript,
   getTypescriptDeclaration,
+  getTypescriptPaths,
   Import,
   ImportTypescript,
   Javascript,
@@ -37,12 +38,14 @@ export function getEslintConfig(
 ): EslintConfigWithExtends[] {
   const Typescript = getTypescript(options?.tsconfig);
   const TypescriptDeclaration = getTypescriptDeclaration(options?.tsconfig);
+  const TypescriptPaths = getTypescriptPaths(options?.tsconfig);
   const _configs = [
     Base,
     Eslint,
     EslintComments,
     Typescript,
     TypescriptDeclaration,
+    TypescriptPaths,
     Javascript,
     Import,
     ImportTypescript,

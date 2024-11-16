@@ -24,3 +24,4 @@ export { default as RequireSort } from './require-sort';
 export { default as Sonar } from './sonar';
 export * from './typescript';
 export * from './typescript-declaration';
+export * from './typescript-paths';
