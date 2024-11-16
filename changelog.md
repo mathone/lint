@@ -1,3 +1,17 @@
+## 🔖 0.5.0 (2024-11-16)
+
+### 💡 Features
+
+- [Config Inspector](https://github.com/eslint/config-inspector);
+
+#### 🧩 Eslint Plugins
+
+- [Json](https://github.com/azeemba/eslint-plugin-json);
+- [Promise](https://github.com/eslint-community/eslint-plugin-promise);
+- [Typescript Paths](https://github.com/vitonsky/eslint-plugin-paths);
+- [No Secrets](https://github.com/nickdeis/eslint-plugin-no-secrets);
+- [GraphQL](https://the-guild.dev/graphql/eslint/docs);
+
 ## 🔖 0.4.0 (2024-11-10)
 
 ### 💡 Features
