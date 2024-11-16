@@ -1,6 +1,7 @@
 export { default as Base } from './base';
 export { default as Eslint } from './eslint';
 export { default as EslintComments } from './eslint-comments';
+export * from './graphql';
 export { default as Import } from './import';
 export * from './import-sort';
 export { default as ImportTypescript } from './import-typescript';

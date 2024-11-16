@@ -2,12 +2,13 @@ import { type ConfigWithExtends as ConfigWithExtendsBase } from 'typescript-esli
 import { type TSESLint } from '@typescript-eslint/utils';
 
 export type Options = {
+  graphqlSchema?: string;
   paths?: TSConfigPaths;
   /**
    * @default './tsconfig.json'
    */
   tsconfig?: string;
-  type: 'react-native' | 'react' | 'typescript';
+  type: 'api' | 'react-native' | 'react' | 'typescript';
 };
 
 export type EslintConfig = TSESLint.FlatConfig.Config;
