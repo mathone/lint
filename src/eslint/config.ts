@@ -16,6 +16,7 @@ import {
   Markdown,
   MarkdownJavascript,
   MarkdownTypescript,
+  NoSecrets,
   Perfectionist,
   Prettier,
   Promise,
@@ -60,6 +61,7 @@ export function getEslintConfig(
     Jest,
     Json,
     Promise,
+    NoSecrets,
   ];
   if (options?.type === 'react') {
     _configs.push(React);

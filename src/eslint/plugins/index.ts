@@ -10,6 +10,7 @@ export { default as Json } from './json';
 export { default as Markdown } from './markdown';
 export { default as MarkdownJavascript } from './markdown-javascript';
 export { default as MarkdownTypescript } from './markdown-typescript';
+export { default as NoSecrets } from './no-secrets';
 export { default as Perfectionist } from './perfectionist';
 export { default as Prettier } from './prettier';
 export { default as Promise } from './promise';
